@@ -9,6 +9,7 @@ public class Main
         ArrayList<Veicolo> veicoli = new ArrayList<>();
         veicoli.add(new Veicolo("ABCD", "Fiat", 10));
         veicoli.add(new Veicolo("ABCF", "OPEL", 10));
+        veicoli.add(new Veicolo("ABCF", "Mercedes", 10));
         Parcheggio parcheggio= new Parcheggio(veicoli);
         for(i=0;i<veicoli.size();i++)
         {
