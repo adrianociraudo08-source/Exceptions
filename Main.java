@@ -1,6 +1,4 @@
-
 import java.util.ArrayList;
-
 public class Main
 {
     public static void main(String[] args)
@@ -16,6 +14,6 @@ public class Main
             System.err.println(veicoli.get(i).getMarca());
 
         }
-        parcheggio.cercaTarga();    
+        parcheggio.cercaTarga(); 
     }
 }
