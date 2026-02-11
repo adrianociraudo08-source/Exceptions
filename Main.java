@@ -1,19 +1,31 @@
 import java.util.ArrayList;
+import java.util.Scanner;
+
 public class Main
 {
-    public static void main(String[] args)
+    public static void main(String[] args) 
     {
-        int i=0;
-        ArrayList<Veicolo> veicoli = new ArrayList<>();
-        veicoli.add(new Veicolo("ABCD", "Fiat", 10));
-        veicoli.add(new Veicolo("ABCF", "OPEL", 10));
-        veicoli.add(new Motociclo(200, "ACEF", "Ducati", 12));
-        Parcheggio parcheggio= new Parcheggio(veicoli);
-        for(i=0;i<veicoli.size();i++)
+        Scanner input = new Scanner(System.in);
+        ArrayList<Alunni> Alunno= new ArrayList<>();
+        int i;
+        Alunno.add(new Alunni("Marco"));
+        Alunno.add(new Alunni("Davide"));
+        try
         {
-            System.err.println(veicoli.get(i).getMarca());
+            double vote=3;
+            Alunno.get(0).addVoto(vote);
 
         }
-        parcheggio.cercaTarga(); 
+        catch (VotoIllegaleException e)
+        {
+               System.out.println("Voto troppo basso");
+        }
+        for(i=0;i<Alunno.size();i++)
+        {
+            System.out.println(Alunno.get(i).toString());
+
+        }   
+        
+        
     }
 }
